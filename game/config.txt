@@ -1,0 +1,9 @@
+Game_name:五日雨;
+Game_key:184e8dc26a384f5;
+Title_img:五日雨/雨中人.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
+Game_Logo:;
+Description:有一个总是在雨天，在同一个公园长椅上安静看书的女孩。;
+Package_name:;
+Default_Language:zh_CN;

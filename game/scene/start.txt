@@ -1,0 +1,27 @@
+;本作基于webgal开发/作者：星海中的沙/本作使用了ai技术
+bgm:s_Title.mp3;
+unlockBgm:s_Title.mp3 -name=雲を追いかけて;
+intro:不止息的雨|与未尽的歌 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:五日雨/雨中人.jpg -next;
+unlockCg:bg.webp -name=良夜; // 解锁CG并赋予名称
+changeFigure:选择立绘文件 -left -next;
+setAnimation:enter-from-left -target=fig-left -next;
+:（城市在雨中变得安静，人也卸下了平日的匆忙。我喜欢这种氛围）;
+:（作为摄影新手，这种天气拍景也再好不过了）;
+:(镜头不由自主地转向了那个长椅上的女孩。她撑着一把素色的伞，整个人仿佛与雨景融为一体。);
+我:她……好像连续三天都出现在这里了。同样的时间，同样的位置。是在等人？还是说，和我一样，只是个贪恋雨声的同类？;
+intro:第四天|雨依旧|好奇驱使我鼓起勇气 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:五日雨/空椅.jpg;
+;
+我:抱歉，打扰了。我连续几天都看到你在这里看书，很冒昧地问一下……这里的景色，有什么特别吗？;
+pixiPerform:rain;
+changeFigure:五日雨/å¾®ä¿¡å¾ç_20251110195859_35_110.png -right -id=1;
+小雨:没什么特别。只是这里的雨声……听起来最干净。;
+:(一阵风夹杂着雨丝吹过，小雨放在长椅上的书页被吹得哗哗作响，夹在里面的几张书签散落在地。我自然地弯腰帮她捡起。);
+我:给。是……《心是孤独的猎手》？;
+:她接过书，微微点头;
+小雨:谢谢。你也喜欢卡森·麦卡勒斯？;
+我:喜欢她笔下那种……温柔的疏离感。;
+changeFigure:none -id=1;
+changeBg:none;
+changeScene:第二章.txt;

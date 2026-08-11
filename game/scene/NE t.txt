@@ -1,0 +1,22 @@
+;普通结局 完整结局
+pixiPerform:rain;
+changeBg:五日雨/空椅.jpg;
+我:能成为你的‘计划之外’，是我的荣幸。保重。;
+changeFigure:五日雨/å¾®ä¿¡å¾ç_20251110195859_35_110.png -right -id=1;
+小雨:谢谢你。;
+:不知道是不是我的错觉，她好像深深的盯着我;
+changeFigure:none -id=1;
+changeBg:五日雨/雨中人.jpg;
+changeFigure:五日雨/女主全身.png -right -next -transform={"position":{"y":200}} -id=3;
+:她起身离开，走入一片朦胧之中;
+setAnimation:shockwaveOut -target=3;
+pixiInit:;
+changeBg: 选择背景图片;
+:雨季结束了，小雨也再也没有出现在那个长椅上。;
+:相机里，留下了那个雨天和那个女孩的影像，成为我私藏的、关于一个宁静世界的记忆。;
+;
+:偶尔会想起她，希望她在自己的世界里，最终找到了与孤独和平共处的方式。;
+:有些相遇，不是为了延续，;
+:而是为了在彼此的生命中，留下一道温柔而深刻的划痕。;
+intro:一场美好的际遇 (Normal End)|落花有意随流水 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+end;

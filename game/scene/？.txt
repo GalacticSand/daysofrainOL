@@ -1,0 +1,5 @@
+
+:宁静的时光啊;
+:就这样，就够了。有些风景，或许只适合收藏在心里。;
+intro:雨停无声？（不能定义的End）|或许，应该选择 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+end;
